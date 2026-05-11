@@ -1,0 +1,1685 @@
+
+<!DOCTYPE html>
+<html lang="en" translate="no">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="google" content="notranslate">
+<title>Autonique — AI Automation, Engineered for Growth</title>
+<meta name="description" content="Premium AI automation systems for ambitious businesses. Lead generation, WhatsApp automation, CRM workflows, and AI receptionists.">
+
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+
+<!-- Brand Typography: Playfair Display (headlines) + Inter (body) per Autonique Brand Guide -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  /* Brand colors per Autonique Brand Guide */
+  --navy: #0B1F3A;
+  --navy-deep: #060f1f;
+  --navy-light: #102849;
+  --gold: #D4AF37;
+  --gold-soft: #c9a449;
+  --teal: #16C7C1;
+  --white: #FFFFFF;
+  --soft-gray: #F5F7FA;
+  --text-gray: #6B7280;
+  --gray-light: #E5E7EB;
+  --gray-mid: #9CA3AF;
+  --line: rgba(212, 175, 55, 0.18);
+  --line-soft: rgba(245, 247, 250, 0.08);
+  --line-mid: rgba(245, 247, 250, 0.14);
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+
+body {
+  background: var(--navy);
+  color: var(--gray-light);
+  font-family: 'Inter', -apple-system, sans-serif;
+  font-weight: 400;
+  line-height: 1.6;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+body::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  background: 
+    radial-gradient(ellipse 90% 60% at 50% -20%, rgba(212, 175, 55, 0.10), transparent 55%),
+    radial-gradient(ellipse 60% 40% at 100% 30%, rgba(22, 199, 193, 0.04), transparent 50%),
+    radial-gradient(ellipse 70% 50% at 0% 80%, rgba(212, 175, 55, 0.04), transparent 50%);
+  pointer-events: none;
+  z-index: 0;
+}
+
+body::after {
+  content: '';
+  position: fixed;
+  inset: 0;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200' viewBox='0 0 200 200'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9'/%3E%3CfeColorMatrix values='0 0 0 0 0.83 0 0 0 0 0.69 0 0 0 0 0.22 0 0 0 0.04 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  opacity: 0.3;
+  pointer-events: none;
+  z-index: 1;
+  mix-blend-mode: overlay;
+}
+
+main, nav, footer { position: relative; z-index: 2; }
+
+/* Navigation */
+nav {
+  position: fixed; top: 0; left: 0; right: 0;
+  padding: 1.4rem 3rem;
+  display: flex; justify-content: space-between; align-items: center;
+  z-index: 100;
+  background: rgba(11, 31, 58, 0.78);
+  backdrop-filter: blur(24px) saturate(180%);
+  -webkit-backdrop-filter: blur(24px) saturate(180%);
+  border-bottom: 1px solid var(--line-soft);
+}
+
+.brand-link { text-decoration: none; display: flex; align-items: center; gap: 0.6rem; }
+.brand-wordmark { height: 32px; width: auto; display: block; }
+
+.nav-links { display: flex; gap: 2.5rem; list-style: none; align-items: center; }
+.nav-links a {
+  color: var(--gray-mid); text-decoration: none;
+  font-size: 0.88rem; font-weight: 500;
+  transition: color 0.3s;
+}
+.nav-links a:hover { color: var(--white); }
+
+.page-lang-toggle {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.5rem 1rem;
+  background: rgba(255,255,255,0.06);
+  border: 1px solid var(--line-soft);
+  border-radius: 100px;
+  color: var(--gray-mid);
+  font-size: 0.85rem;
+  font-weight: 500;
+  font-family: 'Inter', sans-serif;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+.page-lang-toggle:hover {
+  border-color: var(--gold);
+  color: var(--gold);
+}
+
+.nav-cta {
+  padding: 0.7rem 1.5rem;
+  background: var(--gold) !important; color: var(--navy) !important;
+  border-radius: 100px; font-weight: 700; font-size: 0.85rem;
+  text-decoration: none; transition: all 0.3s;
+  opacity: 1 !important;
+  -webkit-text-fill-color: var(--navy) !important;
+}
+.nav-cta:hover { transform: translateY(-1px); box-shadow: 0 8px 24px rgba(212, 175, 55, 0.35); }
+
+/* Hero */
+.hero {
+  min-height: 100vh; display: flex; align-items: center;
+  padding: 9rem 3rem 6rem;
+  max-width: 1400px; margin: 0 auto;
+}
+.hero-content { max-width: 920px; }
+
+.eyebrow {
+  display: inline-flex; align-items: center; gap: 0.6rem;
+  padding: 0.5rem 1.1rem;
+  border: 1px solid var(--line);
+  border-radius: 100px;
+  font-size: 0.74rem; font-weight: 600;
+  color: var(--gold);
+  letter-spacing: 0.14em; text-transform: uppercase;
+  margin-bottom: 2.2rem;
+  background: rgba(212, 175, 55, 0.05);
+  animation: fadeInUp 0.8s ease forwards;
+  opacity: 0;
+}
+.eyebrow::before {
+  content: ''; width: 6px; height: 6px;
+  background: var(--teal); border-radius: 50%;
+  box-shadow: 0 0 10px var(--teal);
+  animation: pulse 2s infinite;
+}
+@keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.4; } }
+
+h1 {
+  font-family: 'Playfair Display', serif;
+  font-weight: 600;
+  font-size: clamp(2.6rem, 5.8vw, 5.4rem);
+  line-height: 1.05;
+  letter-spacing: -0.02em;
+  color: var(--white);
+  margin-bottom: 1.8rem;
+  animation: fadeInUp 0.8s 0.2s ease forwards;
+  opacity: 0;
+}
+h1 .accent { font-style: italic; color: var(--gold); font-weight: 500; }
+
+.sub {
+  font-size: clamp(1.05rem, 1.3vw, 1.2rem);
+  color: var(--gray-mid);
+  max-width: 620px;
+  line-height: 1.7;
+  margin-bottom: 3rem;
+  animation: fadeInUp 0.8s 0.4s ease forwards;
+  opacity: 0;
+}
+
+.urgency-line {
+  font-size: 0.95rem;
+  color: var(--teal);
+  font-weight: 500;
+  margin-bottom: 2rem;
+  letter-spacing: 0.01em;
+  animation: fadeInUp 0.8s 0.5s ease forwards;
+  opacity: 0;
+}
+
+.cta-row {
+  display: flex; gap: 1rem; flex-wrap: wrap;
+  animation: fadeInUp 0.8s 0.6s ease forwards;
+  opacity: 0;
+}
+
+.btn-primary {
+  padding: 1rem 2rem;
+  background: var(--gold); color: var(--navy);
+  border-radius: 100px;
+  font-weight: 600; font-size: 0.95rem;
+  text-decoration: none;
+  display: inline-flex; align-items: center; gap: 0.6rem;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  border: none; cursor: pointer;
+}
+.btn-primary:hover { transform: translateY(-2px); box-shadow: 0 14px 32px rgba(212, 175, 55, 0.4); }
+
+.btn-secondary {
+  padding: 1rem 2rem;
+  background: transparent; color: var(--white);
+  border: 1px solid var(--line-mid);
+  border-radius: 100px;
+  font-weight: 500; font-size: 0.95rem;
+  text-decoration: none;
+  display: inline-flex; align-items: center; gap: 0.6rem;
+  transition: all 0.3s;
+}
+.btn-secondary:hover { border-color: var(--gold); color: var(--gold); background: rgba(212, 175, 55, 0.05); }
+
+.btn-whatsapp { background: #25D366; color: var(--white); border: none; }
+.btn-whatsapp:hover { background: #20BD5C; color: var(--white); border: none; box-shadow: 0 14px 32px rgba(37, 211, 102, 0.4); }
+
+.btn-demo { 
+  background: rgba(22, 199, 193, 0.1); 
+  border-color: rgba(22, 199, 193, 0.3);
+  color: var(--teal);
+}
+.btn-demo:hover { 
+  border-color: var(--teal); 
+  background: rgba(22, 199, 193, 0.15); 
+  color: var(--teal);
+  box-shadow: 0 14px 32px rgba(22, 199, 193, 0.25);
+}
+
+@keyframes fadeInUp {
+  from { transform: translateY(20px); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
+}
+
+/* Trust Strip */
+.trust-strip {
+  padding: 3rem;
+  border-top: 1px solid var(--line-soft);
+  border-bottom: 1px solid var(--line-soft);
+  background: rgba(6, 15, 31, 0.5);
+}
+.trust-inner {
+  max-width: 1400px; margin: 0 auto;
+  display: grid; grid-template-columns: repeat(4, 1fr);
+  gap: 2rem; text-align: center;
+}
+.trust-stat { display: flex; flex-direction: column; gap: 0.4rem; }
+.trust-num {
+  font-family: 'Playfair Display', serif;
+  font-size: 2.6rem; font-weight: 600;
+  color: var(--gold);
+  letter-spacing: -0.02em;
+}
+.trust-label {
+  font-size: 0.72rem; color: var(--gray-mid);
+  letter-spacing: 0.16em; text-transform: uppercase;
+  font-weight: 600;
+}
+
+/* Problem / Solution */
+.problem-section { padding: 7rem 3rem; max-width: 1400px; margin: 0 auto; }
+.problem-inner {
+  display: grid; grid-template-columns: 1.1fr 1fr;
+  gap: 5rem; align-items: center;
+}
+.problem-title {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(2.2rem, 4.2vw, 3.6rem);
+  font-weight: 600; line-height: 1.1;
+  color: var(--white); letter-spacing: -0.02em;
+  margin: 1rem 0 1.5rem;
+}
+.problem-title .accent { font-style: italic; color: var(--gold); font-weight: 500; }
+.problem-body {
+  color: var(--gray-mid);
+  font-size: 1.08rem; line-height: 1.75;
+  max-width: 540px;
+}
+.problem-card {
+  background: rgba(16, 40, 73, 0.6);
+  border: 1px solid var(--line);
+  border-radius: 16px; padding: 1.5rem;
+  display: flex; flex-direction: column; gap: 0.85rem;
+  position: relative;
+  box-shadow: 0 30px 80px rgba(0, 0, 0, 0.5), 0 0 0 1px rgba(212, 175, 55, 0.05);
+}
+.problem-card::before {
+  content: ''; position: absolute; inset: -1px; border-radius: 16px;
+  background: linear-gradient(135deg, rgba(212, 175, 55, 0.4), transparent 60%);
+  z-index: -1; opacity: 0.5;
+}
+.problem-card-row {
+  display: grid; grid-template-columns: 16px 1fr auto;
+  align-items: center; gap: 1rem;
+  padding: 0.85rem 1rem;
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid var(--line-soft);
+  border-radius: 10px;
+  font-size: 0.92rem; color: var(--gray-light);
+  transition: all 0.3s;
+}
+.problem-card-row.active {
+  background: rgba(212, 175, 55, 0.06);
+  border-color: var(--line);
+}
+.problem-card-row .time {
+  font-size: 0.78rem; color: var(--text-gray);
+  letter-spacing: 0.04em;
+  font-feature-settings: 'tnum';
+  font-variant-numeric: tabular-nums;
+}
+.problem-card-row .dot { width: 10px; height: 10px; border-radius: 50%; display: block; }
+.dot-red { background: #EF4444; box-shadow: 0 0 12px rgba(239, 68, 68, 0.6); }
+.dot-gold { background: var(--gold); box-shadow: 0 0 12px rgba(212, 175, 55, 0.6); }
+.dot-green { background: #10B981; box-shadow: 0 0 12px rgba(16, 185, 129, 0.6); }
+
+/* Sections */
+section { padding: 7rem 3rem; max-width: 1400px; margin: 0 auto; }
+.section-header { margin-bottom: 4rem; max-width: 720px; }
+.section-eyebrow {
+  font-size: 0.74rem; color: var(--gold);
+  text-transform: uppercase; letter-spacing: 0.18em;
+  font-weight: 600;
+  margin-bottom: 1rem; display: block;
+}
+.section-title {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(2rem, 3.8vw, 3.4rem);
+  font-weight: 600; line-height: 1.1;
+  color: var(--white); letter-spacing: -0.02em;
+  margin-bottom: 1.2rem;
+}
+.section-title .accent { font-style: italic; color: var(--gold); font-weight: 500; }
+.section-sub { color: var(--gray-mid); font-size: 1.08rem; line-height: 1.7; }
+
+/* Services */
+.services-grid {
+  display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 1.5rem;
+}
+.service-card {
+  padding: 2.5rem 2rem;
+  background: rgba(255, 255, 255, 0.025);
+  border: 1px solid var(--line-soft);
+  border-radius: 16px;
+  transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+  position: relative; overflow: hidden;
+}
+.service-card::before {
+  content: ''; position: absolute;
+  top: 0; left: 0; width: 100%; height: 1px;
+  background: linear-gradient(90deg, transparent, var(--gold), transparent);
+  opacity: 0; transition: opacity 0.4s;
+}
+.service-card:hover {
+  background: rgba(212, 175, 55, 0.04);
+  border-color: var(--line);
+  transform: translateY(-4px);
+}
+.service-card:hover::before { opacity: 1; }
+.service-icon {
+  width: 48px; height: 48px;
+  border-radius: 10px;
+  background: linear-gradient(135deg, rgba(22, 199, 193, 0.15), rgba(22, 199, 193, 0.04));
+  border: 1px solid rgba(22, 199, 193, 0.2);
+  display: flex; align-items: center; justify-content: center;
+  margin-bottom: 1.5rem;
+  color: var(--teal);
+}
+.service-icon svg { width: 22px; height: 22px; }
+.service-title {
+  font-family: 'Playfair Display', serif;
+  font-weight: 600; font-size: 1.35rem;
+  color: var(--white);
+  margin-bottom: 0.75rem; letter-spacing: -0.01em;
+}
+.service-desc { color: var(--gray-mid); font-size: 0.95rem; line-height: 1.65; }
+
+/* Why */
+.why-section { background: linear-gradient(180deg, transparent, rgba(6, 15, 31, 0.6), transparent); }
+.why-grid {
+  display: grid; grid-template-columns: repeat(3, 1fr);
+  gap: 3rem; margin-top: 4rem;
+}
+.why-item { padding-top: 2rem; border-top: 1px solid var(--line); }
+.why-num {
+  font-size: 0.78rem; color: var(--gold);
+  letter-spacing: 0.18em;
+  margin-bottom: 1rem; text-transform: uppercase; font-weight: 600;
+}
+.why-title {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.4rem; color: var(--white);
+  margin-bottom: 0.85rem; font-weight: 600; letter-spacing: -0.01em;
+}
+.why-desc { color: var(--gray-mid); font-size: 0.95rem; line-height: 1.7; }
+
+/* Demo Section */
+.demo-section {
+  padding: 7rem 3rem; max-width: 1400px; margin: 0 auto;
+  text-align: center;
+}
+.demo-inner { max-width: 900px; margin: 0 auto; }
+.demo-section .section-eyebrow,
+.demo-section .section-title,
+.demo-section .section-sub { text-align: center; margin-left: auto; margin-right: auto; }
+.demo-section .section-sub { max-width: 640px; margin-bottom: 3rem; }
+
+.demo-card {
+  background: linear-gradient(135deg, rgba(22, 199, 193, 0.06), rgba(212, 175, 55, 0.04));
+  border: 1px solid var(--line);
+  border-radius: 24px;
+  padding: 4rem 2rem;
+  position: relative;
+  overflow: hidden;
+}
+.demo-card::before {
+  content: ''; position: absolute; inset: 0;
+  background: radial-gradient(circle at 50% 0%, rgba(22, 199, 193, 0.1), transparent 60%);
+  pointer-events: none;
+}
+.demo-coming-soon { position: relative; }
+.demo-icon {
+  width: 80px; height: 80px;
+  border-radius: 20px;
+  background: linear-gradient(135deg, rgba(22, 199, 193, 0.2), rgba(22, 199, 193, 0.05));
+  border: 1px solid rgba(22, 199, 193, 0.3);
+  display: flex; align-items: center; justify-content: center;
+  margin: 0 auto 2rem;
+  color: var(--teal);
+}
+.demo-coming-soon h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(1.6rem, 2.8vw, 2.2rem);
+  font-weight: 600;
+  color: var(--white);
+  letter-spacing: -0.02em;
+  margin-bottom: 1rem;
+}
+.demo-coming-soon p {
+  color: var(--gray-mid);
+  font-size: 1.05rem;
+  line-height: 1.7;
+  max-width: 560px;
+  margin: 0 auto 1.5rem;
+}
+
+.demo-whatsapp-highlight {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.75rem 1.5rem;
+  background: rgba(37, 211, 102, 0.1);
+  border: 1px solid rgba(37, 211, 102, 0.3);
+  border-radius: 100px;
+  color: #25D366;
+  font-size: 0.95rem;
+  font-weight: 500;
+  margin: 0 auto;
+}
+
+/* Demo Section */
+.demo-section { padding: 7rem 3rem; max-width: 1400px; margin: 0 auto; text-align: center; }
+.demo-inner { max-width: 1100px; margin: 0 auto; }
+.demo-section .section-eyebrow,
+.demo-section .section-title,
+.demo-section .section-sub { text-align: center; margin-left: auto; margin-right: auto; }
+.demo-section .section-sub { max-width: 640px; margin-bottom: 3rem; }
+
+/* Chat Demo Layout */
+.chat-demo-wrapper {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: 2rem;
+  text-align: left;
+}
+
+/* Language Toggle */
+.lang-toggle {
+  margin-left: auto;
+  display: flex;
+  gap: 0.25rem;
+  background: rgba(255,255,255,0.06);
+  border-radius: 100px;
+  padding: 0.2rem;
+}
+.lang-btn {
+  padding: 0.3rem 0.75rem;
+  border: none;
+  border-radius: 100px;
+  font-size: 0.78rem;
+  font-weight: 600;
+  cursor: pointer;
+  background: transparent;
+  color: var(--gray-mid);
+  font-family: 'Inter', sans-serif;
+  transition: all 0.2s;
+}
+.lang-btn.active {
+  background: var(--gold);
+  color: var(--navy);
+}
+
+/* Name Capture */
+.name-capture {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem 1.5rem;
+}
+.name-capture-inner {
+  text-align: center;
+  width: 100%;
+  max-width: 320px;
+}
+.name-capture-icon {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+}
+.name-capture-inner h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.4rem;
+  color: var(--white);
+  margin-bottom: 0.5rem;
+}
+.name-capture-inner p {
+  color: var(--gray-mid);
+  font-size: 0.9rem;
+  margin-bottom: 1.25rem;
+  line-height: 1.5;
+}
+
+/* Chat Widget */
+.chat-widget {
+  background: rgba(16, 40, 73, 0.6);
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  min-height: 520px;
+}
+
+.chat-header {
+  padding: 1rem 1.25rem;
+  background: rgba(212, 175, 55, 0.08);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.chat-header-avatar {
+  width: 38px; height: 38px;
+  background: var(--gold);
+  border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  color: var(--navy);
+  flex-shrink: 0;
+}
+
+.chat-header-name {
+  font-family: 'Playfair Display', serif;
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--white);
+}
+
+.chat-header-status {
+  font-size: 0.75rem;
+  color: var(--gray-mid);
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.status-dot {
+  width: 7px; height: 7px;
+  background: #10B981;
+  border-radius: 50%;
+  box-shadow: 0 0 8px rgba(16, 185, 129, 0.8);
+  animation: pulse 2s infinite;
+}
+
+.chat-messages {
+  flex: 1;
+  padding: 1.25rem;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  max-height: 300px;
+}
+
+.chat-message { display: flex; flex-direction: column; gap: 0.25rem; }
+.chat-message.user { align-items: flex-end; }
+.chat-message.bot { align-items: flex-start; }
+
+.message-bubble {
+  max-width: 85%;
+  padding: 0.75rem 1rem;
+  border-radius: 14px;
+  font-size: 0.9rem;
+  line-height: 1.5;
+}
+
+.chat-message.user .message-bubble {
+  background: var(--gold);
+  color: var(--navy);
+  border-bottom-right-radius: 4px;
+  font-weight: 500;
+}
+
+.chat-message.bot .message-bubble {
+  background: rgba(255, 255, 255, 0.08);
+  color: var(--gray-light);
+  border-bottom-left-radius: 4px;
+  border: 1px solid var(--line-soft);
+}
+
+.message-bubble.typing {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  padding: 0.85rem 1rem;
+}
+
+.typing-dot {
+  width: 7px; height: 7px;
+  background: var(--gray-mid);
+  border-radius: 50%;
+  animation: typingBounce 1.2s infinite;
+}
+
+.typing-dot:nth-child(2) { animation-delay: 0.2s; }
+.typing-dot:nth-child(3) { animation-delay: 0.4s; }
+
+@keyframes typingBounce {
+  0%, 60%, 100% { transform: translateY(0); }
+  30% { transform: translateY(-6px); }
+}
+
+.message-time {
+  font-size: 0.7rem;
+  color: var(--gray-dim);
+  padding: 0 0.25rem;
+}
+
+/* Suggestions */
+.chat-suggestions {
+  padding: 0.5rem 1.25rem;
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+  border-top: 1px solid var(--line-soft);
+}
+
+.suggestion-chip {
+  padding: 0.4rem 0.85rem;
+  background: rgba(22, 199, 193, 0.1);
+  border: 1px solid rgba(22, 199, 193, 0.25);
+  border-radius: 100px;
+  color: var(--teal);
+  font-size: 0.78rem;
+  font-family: 'Inter', sans-serif;
+  cursor: pointer;
+  transition: all 0.2s;
+  white-space: nowrap;
+}
+
+.suggestion-chip:hover {
+  background: rgba(22, 199, 193, 0.2);
+  border-color: var(--teal);
+}
+
+/* Input */
+.chat-input-row {
+  padding: 1rem 1.25rem;
+  display: flex;
+  gap: 0.75rem;
+  border-top: 1px solid var(--line-soft);
+}
+
+.chat-input {
+  flex: 1;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid var(--line-soft);
+  border-radius: 100px;
+  padding: 0.65rem 1rem;
+  color: var(--white);
+  font-family: 'Inter', sans-serif;
+  font-size: 0.9rem;
+  outline: none;
+  transition: border-color 0.3s;
+}
+
+.chat-input:focus { border-color: var(--gold); }
+.chat-input::placeholder { color: var(--gray-dim); }
+
+.chat-send-btn {
+  width: 40px; height: 40px;
+  background: var(--gold);
+  border: none;
+  border-radius: 50%;
+  color: var(--navy);
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  transition: all 0.2s;
+}
+
+.chat-send-btn:hover { transform: scale(1.1); box-shadow: 0 4px 12px rgba(212, 175, 55, 0.4); }
+.chat-send-btn:disabled { opacity: 0.5; cursor: not-allowed; transform: none; }
+
+.chat-disclaimer {
+  padding: 0.5rem 1.25rem 0.75rem;
+  font-size: 0.72rem;
+  color: var(--gray-dim);
+  text-align: center;
+}
+
+/* Pipeline Panel */
+.pipeline-panel {
+  background: rgba(6, 15, 31, 0.6);
+  border: 1px solid var(--line-soft);
+  border-radius: 20px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  min-height: 520px;
+}
+
+.pipeline-header {
+  padding: 1rem 1.25rem;
+  background: rgba(22, 199, 193, 0.06);
+  border-bottom: 1px solid var(--line-soft);
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--teal);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.pipeline-empty {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  padding: 2rem;
+  color: var(--gray-dim);
+  text-align: center;
+}
+
+.pipeline-empty p { font-size: 0.85rem; line-height: 1.6; }
+
+.pipeline-entries {
+  padding: 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  overflow-y: auto;
+  max-height: 460px;
+}
+
+.pipeline-entry {
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid var(--line-soft);
+  border-radius: 12px;
+  padding: 0.85rem 1rem;
+  animation: slideIn 0.3s ease;
+}
+
+@keyframes slideIn {
+  from { opacity: 0; transform: translateY(-8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.pipeline-entry-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.5rem;
+}
+
+.pipeline-intent-badge {
+  font-size: 0.72rem;
+  font-weight: 700;
+  padding: 0.2rem 0.6rem;
+  border-radius: 100px;
+  letter-spacing: 0.06em;
+}
+
+.intent-BOOKING { background: rgba(16, 185, 129, 0.15); color: #10B981; border: 1px solid rgba(16, 185, 129, 0.3); }
+.intent-CANCELLATION { background: rgba(239, 68, 68, 0.15); color: #EF4444; border: 1px solid rgba(239, 68, 68, 0.3); }
+.intent-RESCHEDULING { background: rgba(212, 175, 55, 0.15); color: var(--gold); border: 1px solid var(--line); }
+.intent-INQUIRY { background: rgba(22, 199, 193, 0.15); color: var(--teal); border: 1px solid rgba(22, 199, 193, 0.3); }
+
+.pipeline-entry-time {
+  font-size: 0.7rem;
+  color: var(--gray-dim);
+}
+
+.pipeline-entry-name {
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: var(--white);
+  margin-bottom: 0.25rem;
+}
+
+.pipeline-entry-detail {
+  font-size: 0.8rem;
+  color: var(--gray-mid);
+}
+
+.pipeline-saved-badge {
+  margin-top: 0.5rem;
+  font-size: 0.7rem;
+  color: #10B981;
+  display: flex;
+  align-items: center;
+  gap: 0.3rem;
+}
+
+@media (max-width: 768px) {
+  .chat-demo-wrapper { grid-template-columns: 1fr; }
+  .pipeline-panel { min-height: 300px; }
+  .demo-section { padding: 5rem 1.5rem; }
+}
+
+/* CTA Banner */
+.cta-banner {
+  margin: 6rem auto; max-width: 1100px;
+  padding: 5rem 3rem; border-radius: 24px;
+  background: linear-gradient(135deg, rgba(212, 175, 55, 0.12), rgba(22, 199, 193, 0.04));
+  border: 1px solid var(--line);
+  text-align: center; position: relative; overflow: hidden;
+}
+.cta-banner::before {
+  content: ''; position: absolute; inset: 0;
+  background: radial-gradient(circle at 50% 0%, rgba(212, 175, 55, 0.15), transparent 70%);
+  pointer-events: none;
+}
+.cta-banner h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(1.8rem, 3.5vw, 2.8rem);
+  font-weight: 600; color: var(--white);
+  margin-bottom: 1rem; letter-spacing: -0.02em;
+  position: relative;
+}
+.cta-banner h2 .accent { font-style: italic; color: var(--gold); font-weight: 500; }
+.cta-banner p {
+  color: var(--gray-mid); font-size: 1.05rem;
+  max-width: 540px; margin: 0 auto 2.5rem;
+  position: relative;
+}
+.cta-banner .cta-row { justify-content: center; position: relative; }
+
+/* Form */
+.form-section { padding-top: 4rem; padding-bottom: 7rem; }
+.form-grid {
+  display: grid; grid-template-columns: 1fr 1.2fr;
+  gap: 5rem; align-items: start;
+  max-width: 1200px; margin: 0 auto;
+}
+.form-info h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(1.9rem, 3.3vw, 2.6rem);
+  font-weight: 600; color: var(--white);
+  letter-spacing: -0.02em; line-height: 1.1;
+  margin-bottom: 1.2rem;
+}
+.form-info h3 .accent { font-style: italic; color: var(--gold); font-weight: 500; }
+.form-info p { color: var(--gray-mid); font-size: 1.02rem; line-height: 1.7; margin-bottom: 2rem; }
+.contact-list { list-style: none; display: flex; flex-direction: column; gap: 1rem; margin-top: 2rem; }
+.contact-item { display: flex; align-items: center; gap: 0.85rem; color: var(--gray-light); font-size: 0.93rem; }
+.contact-icon {
+  width: 36px; height: 36px; border-radius: 8px;
+  background: rgba(22, 199, 193, 0.1);
+  border: 1px solid rgba(22, 199, 193, 0.2);
+  display: flex; align-items: center; justify-content: center;
+  color: var(--teal); flex-shrink: 0;
+}
+.contact-icon svg { width: 16px; height: 16px; }
+.form-frame {
+  background: var(--white);
+  border: 1px solid var(--line-soft);
+  border-radius: 20px;
+  padding: 1.5rem;
+  min-height: 500px;
+  box-shadow: 0 30px 60px rgba(0, 0, 0, 0.3);
+}
+.form-frame iframe {
+  width: 100%; height: 600px; border: 0;
+  border-radius: 12px; background: transparent;
+}
+
+/* Footer */
+footer { border-top: 1px solid var(--line-soft); padding: 4rem 3rem 2rem; background: var(--navy-deep); }
+.footer-inner {
+  max-width: 1400px; margin: 0 auto;
+  display: grid; grid-template-columns: 2fr 1fr 1fr 1fr;
+  gap: 3rem; margin-bottom: 3rem;
+}
+.footer-brand { margin-bottom: 1rem; display: block; }
+.footer-brand .brand-wordmark { height: 36px; }
+.footer-tagline { color: var(--gray-mid); font-size: 0.9rem; line-height: 1.65; max-width: 320px; }
+.footer-col h4 {
+  color: var(--white);
+  font-size: 0.78rem; font-weight: 700;
+  letter-spacing: 0.14em; text-transform: uppercase;
+  margin-bottom: 1.2rem;
+}
+.footer-col ul { list-style: none; display: flex; flex-direction: column; gap: 0.7rem; }
+.footer-col a { color: var(--gray-mid); text-decoration: none; font-size: 0.9rem; transition: color 0.3s; }
+.footer-col a:hover { color: var(--gold); }
+.footer-bottom {
+  max-width: 1400px; margin: 0 auto;
+  padding-top: 2rem; border-top: 1px solid var(--line-soft);
+  display: flex; justify-content: space-between; align-items: center;
+  flex-wrap: wrap; gap: 1rem;
+}
+.footer-bottom p { color: var(--text-gray); font-size: 0.85rem; }
+
+/* WhatsApp Float */
+.whatsapp-float {
+  position: fixed; bottom: 2rem; right: 2rem;
+  width: 56px; height: 56px;
+  background: #25D366; border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  box-shadow: 0 8px 24px rgba(37, 211, 102, 0.4);
+  z-index: 99; transition: transform 0.3s;
+  text-decoration: none; color: white;
+}
+.whatsapp-float:hover { transform: scale(1.1); }
+.whatsapp-float svg { width: 28px; height: 28px; }
+
+/* Responsive */
+@media (max-width: 968px) {
+  nav { padding: 1.2rem 1.5rem; }
+  .nav-links { display: none; }
+  .hero { padding: 7rem 1.5rem 4rem; }
+  section { padding: 5rem 1.5rem; }
+  .trust-inner { grid-template-columns: repeat(2, 1fr); gap: 2rem 1rem; }
+  .why-grid { grid-template-columns: 1fr; gap: 2rem; }
+  .form-grid { grid-template-columns: 1fr; gap: 2.5rem; }
+  .footer-inner { grid-template-columns: 1fr 1fr; gap: 2rem; }
+  .cta-banner { padding: 3rem 1.5rem; margin: 3rem 1.5rem; }
+  .problem-inner { grid-template-columns: 1fr; gap: 2.5rem; }
+  .problem-section { padding: 5rem 1.5rem; }
+}
+@media (max-width: 600px) {
+  .footer-inner { grid-template-columns: 1fr; }
+  .footer-bottom { flex-direction: column; text-align: center; }
+}
+</style>
+</head>
+<body>
+
+<nav>
+  <a href="#" class="brand-link">
+    <!-- <img class="brand-wordmark" src="autonique-wordmark.svg" alt="Autonique" /> -->
+    <img class="brand-wordmark" src="autonique-wordmark.svg" alt="Autonique" />
+  </a>
+  <ul class="nav-links">
+    <li><a href="#services" data-t="navServices">Services</a></li>
+    <li><a href="#why" data-t="navWhy">Why Us</a></li>
+    <li><a href="#demo" data-t="navDemo">Try Demo</a></li>
+    <li><a href="#contact" data-t="navContact">Contact</a></li>
+    <li>
+      <button class="page-lang-toggle" id="pageLangBtn" onclick="togglePageLanguage()">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="14" height="14"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+        <span id="pageLangLabel">عربي</span>
+      </button>
+    </li>
+    <li><a href="#contact" class="nav-cta" data-t="navCta">Book Free Demo</a></li>
+  </ul>
+</nav>
+
+<main>
+
+<section class="hero">
+  <div class="hero-content">
+    <span class="eyebrow" data-t="eyebrow">AI Automation · Engineered in Kuwait</span>
+    <h1 data-t="h1">AI Automation, <span class="accent">Engineered</span> for Growth.</h1>
+    <p class="sub" data-t="sub">We build intelligent systems that capture, qualify, and convert leads — so your team can focus on closing.</p>
+    <p class="urgency-line" data-t="urgency">⚡ Clinics are losing patients daily due to slow replies — we fix that in 48 hours.</p>
+    <div class="cta-row">
+      <a href="#contact" class="btn-primary">
+        <span data-t="heroCta1">Book Free Demo</span>
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+      </a>
+      <a href="#demo" class="btn-secondary btn-demo">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+        <span data-t="heroCta2">See It Work Live</span>
+      </a>
+      <a href="https://wa.me/96599893300" target="_blank" class="btn-secondary btn-whatsapp">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893A11.821 11.821 0 0020.885 3.488"/></svg>
+        <span data-t="heroCta3">Chat on WhatsApp</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<div class="trust-strip">
+  <div class="trust-inner">
+    <div class="trust-stat"><div class="trust-num" data-t="t1n">&lt;30s</div><div class="trust-label" data-t="t1l">WhatsApp response to every lead</div></div>
+    <div class="trust-stat"><div class="trust-num" data-t="t2n">70%</div><div class="trust-label" data-t="t2l">Missed leads recovered</div></div>
+    <div class="trust-stat"><div class="trust-num" data-t="t3n">48h</div><div class="trust-label" data-t="t3l">From signup to live system</div></div>
+    <div class="trust-stat"><div class="trust-num" data-t="t4n">24/7</div><div class="trust-label" data-t="t4l">AI working while you sleep</div></div>
+  </div>
+</div>
+
+<section class="problem-section">
+  <div class="problem-inner">
+    <div class="problem-text">
+      <span class="section-eyebrow" data-t="probEyebrow">The Problem</span>
+      <h2 class="problem-title" data-t="probTitle">Stop losing leads. <br><span class="accent">Start scaling intelligently.</span></h2>
+      <p class="problem-body" data-t="probBody">Most businesses lose leads to slow follow-ups, missed messages, and disorganized pipelines. Autonique deploys end-to-end AI automation systems that work 24/7 — qualifying every lead, replying instantly, and never letting one slip through.</p>
+    </div>
+    <div class="problem-visual">
+      <div class="problem-card">
+        <div class="problem-card-row"><span class="dot dot-red"></span><span>Lead arrives at 11 PM</span><span class="time">23:00</span></div>
+        <div class="problem-card-row active"><span class="dot dot-gold"></span><span>AI qualifies in 12 seconds</span><span class="time">23:00:12</span></div>
+        <div class="problem-card-row active"><span class="dot dot-gold"></span><span>WhatsApp auto-reply sent</span><span class="time">23:00:14</span></div>
+        <div class="problem-card-row active"><span class="dot dot-gold"></span><span>Sales team alerted</span><span class="time">23:00:15</span></div>
+        <div class="problem-card-row"><span class="dot dot-green"></span><span>Lead converted</span><span class="time">+ 4h</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="services">
+  <div class="section-header">
+    <span class="section-eyebrow" data-t="servEyebrow">What We Build</span>
+    <h2 class="section-title" data-t="servTitle">Premium <span class="accent">AI systems</span> for ambitious teams.</h2>
+    <p class="section-sub" data-t="servSub">Each solution is engineered with production-grade architecture, designed to scale with your business and deliver measurable outcomes.</p>
+  </div>
+  <div class="services-grid">
+    <div class="service-card">
+      <div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2v4m0 12v4M4.93 4.93l2.83 2.83m8.48 8.48l2.83 2.83M2 12h4m12 0h4M4.93 19.07l2.83-2.83m8.48-8.48l2.83-2.83"/><circle cx="12" cy="12" r="4"/></svg></div>
+      <h3 class="service-title" data-t="s1">AI Lead Generation</h3>
+      <p class="service-desc" data-t="s1d">Capture, qualify, and prioritize every lead with AI-driven workflows that never sleep. Hot, warm, and cold routing built in.</p>
+    </div>
+    <div class="service-card">
+      <div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg></div>
+      <h3 class="service-title" data-t="s2">WhatsApp Automation</h3>
+      <p class="service-desc" data-t="s2d">Instant, intelligent replies via WhatsApp. Personalized at scale — across thousands of conversations, in any language.</p>
+    </div>
+    <div class="service-card">
+      <div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14c0 1.66 4.03 3 9 3s9-1.34 9-3V5"/><path d="M3 12c0 1.66 4.03 3 9 3s9-1.34 9-3"/></svg></div>
+      <h3 class="service-title" data-t="s3">CRM &amp; Pipeline Systems</h3>
+      <p class="service-desc" data-t="s3d">Full sales pipeline visibility with auto-updating dashboards, classification, and SLA tracking. Built for speed and clarity.</p>
+    </div>
+    <div class="service-card">
+      <div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg></div>
+      <h3 class="service-title" data-t="s4">Custom AI Workflows</h3>
+      <p class="service-desc" data-t="s4d">Bespoke automation engineered for your business. From content generation to multi-step decision trees and integrations.</p>
+    </div>
+    <div class="service-card">
+      <div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg></div>
+      <h3 class="service-title" data-t="s5">AI Receptionist for Clinics</h3>
+      <p class="service-desc" data-t="s5d">24/7 booking, triage, and patient communication. Multi-lingual, calendar-integrated, and built for healthcare workflows.</p>
+    </div>
+  </div>
+</section>
+
+<section id="why" class="why-section">
+  <div class="section-header">
+    <span class="section-eyebrow" data-t="whyEyebrow">Why Autonique</span>
+    <h2 class="section-title" data-t="whyTitle">Engineered for <span class="accent">precision</span>. Designed for scale.</h2>
+    <p class="section-sub" data-t="whySub">We don't ship templates. Every system we build is purpose-engineered, production-tested, and aligned with your business outcomes.</p>
+  </div>
+  <div class="why-grid">
+    <div class="why-item">
+      <div class="why-num" data-t="w1n">01 — Premium Engineering</div>
+      <h3 class="why-title" data-t="w1t">Production-grade architecture</h3>
+      <p class="why-desc" data-t="w1d">Clean code, error handling, monitoring. Every workflow is built with the discipline of enterprise infrastructure — not a quick demo.</p>
+    </div>
+    <div class="why-item">
+      <div class="why-num" data-t="w2n">02 — Rapid Delivery</div>
+      <h3 class="why-title" data-t="w2t">From concept to live system in days</h3>
+      <p class="why-desc" data-t="w2d">Our delivery cadence is measured in days, not months. Most clients see their first AI workflow live within a week of kickoff.</p>
+    </div>
+    <div class="why-item">
+      <div class="why-num" data-t="w3n">03 — Full Ownership</div>
+      <h3 class="why-title" data-t="w3t">You own everything we build</h3>
+      <p class="why-desc" data-t="w3d">Code, credentials, accounts, documentation. No vendor lock-in. Complete handover with every project — by design.</p>
+    </div>
+  </div>
+</section>
+
+<!-- Live Demo Section -->
+<section id="demo" class="demo-section">
+  <div class="demo-inner">
+    <span class="section-eyebrow" data-t="demoEyebrow">Live AI Demo</span>
+    <h2 class="section-title" data-t="demoTitle">Experience the <span class="accent">AI Receptionist</span> live.</h2>
+    <p class="section-sub" data-t="demoSub">Type a message as a patient would — book, cancel, or reschedule an appointment. Watch the AI handle it instantly in Arabic or English.</p>
+
+    <div class="chat-demo-wrapper">
+      <!-- Left: Chat Widget -->
+      <div class="chat-widget">
+        <div class="chat-header">
+          <div class="chat-header-avatar">
+            <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 14.5v-9l6 4.5-6 4.5z"/></svg>
+          </div>
+          <div class="chat-header-info">
+            <div class="chat-header-name">AUTONIQUE AI Receptionist</div>
+            <div class="chat-header-status"><span class="status-dot"></span>Online — Dental & Aesthetic Clinic</div>
+          </div>
+          <div class="lang-toggle">
+            <button class="lang-btn active" id="btnEN" onclick="setLanguage('EN')">EN</button>
+            <button class="lang-btn" id="btnAR" onclick="setLanguage('AR')">عربي</button>
+          </div>
+        </div>
+
+        <!-- Name Capture Screen -->
+        <div class="name-capture" id="nameCapture">
+          <div class="name-capture-inner">
+            <div class="name-capture-icon">👋</div>
+            <h3 id="nameTitle">Welcome!</h3>
+            <p id="nameSubtitle">Please enter your name to get started.</p>
+            <input type="text" id="nameInput" class="chat-input" placeholder="Your name..." style="margin-bottom: 0.75rem; border-radius: 12px; padding: 0.75rem 1rem;" />
+            <button class="chat-send-btn" id="nameSubmitBtn" onclick="submitName()" style="width: 100%; border-radius: 12px; height: 44px; font-size: 0.9rem; font-family: Inter, sans-serif; font-weight: 600;">
+              <span id="startText">Start Chat</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Chat Messages -->
+        <div class="chat-messages" id="chatMessages" style="display:none;"></div>
+
+        <div class="chat-suggestions" id="chatSuggestions" style="display:none;">
+          <button class="suggestion-chip" id="chip1" onclick="sendSuggestion(suggestions[currentLang][0])">📅 <span id="chip1text">Book appointment</span></button>
+          <button class="suggestion-chip" id="chip2" onclick="sendSuggestion(suggestions[currentLang][1])">❌ <span id="chip2text">Cancel appointment</span></button>
+          <button class="suggestion-chip" id="chip3" onclick="sendSuggestion(suggestions[currentLang][2])">🔄 <span id="chip3text">Reschedule</span></button>
+        </div>
+
+        <div class="chat-input-row" id="chatInputRow" style="display:none;">
+          <input type="text" id="chatInput" class="chat-input" placeholder="Type your message..." onkeypress="handleKeyPress(event)" />
+          <button class="chat-send-btn" onclick="sendMessage()" id="sendBtn">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" width="18" height="18"><path d="M22 2L11 13M22 2L15 22 11 13 2 9l20-7z"/></svg>
+          </button>
+        </div>
+
+        <div class="chat-disclaimer" id="chatDisclaimer" style="display:none;">
+          🔴 Live system — messages are processed by real AI and saved to pipeline
+        </div>
+      </div>
+
+      <!-- Right: Pipeline View -->
+      <div class="pipeline-panel">
+        <div class="pipeline-header">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="16" height="16"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></svg>
+          Live Pipeline
+        </div>
+        <div class="pipeline-empty" id="pipelineEmpty">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="32" height="32"><circle cx="12" cy="12" r="10"/><path d="M12 8v4l3 3"/></svg>
+          <p>Pipeline updates will appear here after each interaction</p>
+        </div>
+        <div class="pipeline-entries" id="pipelineEntries"></div>
+      </div>
+    </div>
+
+    <div class="demo-whatsapp-highlight" style="margin-top: 2rem;">
+      <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893A11.821 11.821 0 0020.885 3.488"/></svg>
+      <span>Want a full walkthrough? <a href="https://wa.me/96599893300?text=Hi%2C%20I%27d%20like%20to%20see%20a%20live%20demo%20of%20Autonique" target="_blank" style="color: var(--gold); text-decoration: underline;">Chat with us on WhatsApp</a></span>
+    </div>
+  </div>
+</section>
+
+<div class="cta-banner">
+  <h2 data-t="ctaTitle">Ready to <span class="accent">automate</span> what matters?</h2>
+  <p data-t="ctaBody">Tell us about your operation. We'll respond within hours with a tailored automation roadmap.</p>
+  <div class="cta-row">
+    <a href="#contact" class="btn-primary"><span data-t="ctaBtn1">Book Free Demo</span>
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+    </a>
+    <a href="https://wa.me/96599893300" target="_blank" class="btn-secondary btn-whatsapp">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893A11.821 11.821 0 0020.885 3.488"/></svg>
+      <span data-t="ctaBtn2">Talk to us</span>
+    </a>
+  </div>
+</div>
+
+<section id="contact" class="form-section">
+  <div class="form-grid">
+    <div class="form-info">
+      <h3 data-t="formTitle">Let's <span class="accent">build something</span> intelligent.</h3>
+      <p data-t="formSub">Share a few details about your business and we'll respond with a custom automation plan within hours.</p>
+      <ul class="contact-list">
+        <li class="contact-item">
+          <span class="contact-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></span>
+          Kuwait City, Kuwait
+        </li>
+        <li class="contact-item">
+          <span class="contact-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg></span>
+          +965 99893300
+        </li>
+        <li class="contact-item">
+          <span class="contact-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg></span>
+          hello@autonique.ai
+        </li>
+      </ul>
+    </div>
+    <div class="form-frame">
+      <iframe data-tally-src="https://tally.so/embed/RGB7eK?alignLeft=1&hideTitle=1&transparentBackground=1&dynamicHeight=1&theme=dark" loading="lazy" frameborder="0" marginheight="0" marginwidth="0" title="Autonique Contact Form"></iframe>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="footer-inner">
+    <div class="footer-col">
+      <a href="#" class="brand-link footer-brand">
+        <img class="brand-wordmark" src="autonique-wordmark.svg" alt="Autonique" />
+      </a>
+      <p class="footer-tagline" data-t="footerTag">Premium AI automation systems engineered for ambitious teams. Designed in Kuwait, deployed globally.</p>
+    </div>
+    <div class="footer-col">
+      <h4>Solutions</h4>
+      <ul>
+        <li><a href="#services">Lead Generation</a></li>
+        <li><a href="#services">WhatsApp Automation</a></li>
+        <li><a href="#services">CRM Systems</a></li>
+        <li><a href="#services">Custom Workflows</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Company</h4>
+      <ul>
+        <li><a href="#why">Why Autonique</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><a href="https://wa.me/96599893300" target="_blank">WhatsApp</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Get in Touch</h4>
+      <ul>
+        <li><a href="mailto:hello@autonique.ai">hello@autonique.ai</a></li>
+        <li><a href="https://wa.me/96599893300">+965 99893300</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p data-t="footerCopy">&copy; 2026 Autonique. All rights reserved.</p>
+    <p data-t="footerCraft">Crafted with intention.</p>
+  </div>
+</footer>
+
+<a href="https://wa.me/96599893300" target="_blank" class="whatsapp-float" aria-label="Chat on WhatsApp">
+  <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893A11.821 11.821 0 0020.885 3.488"/></svg>
+</a>
+
+<script>
+var d=document,w="https://tally.so/widgets/embed.js",v=function(){"undefined"!=typeof Tally?Tally.loadEmbeds():d.querySelectorAll("iframe[data-tally-src]:not([src])").forEach((function(e){e.src=e.dataset.tallySrc}))};if("undefined"!=typeof Tally)v();else if(d.querySelector('script[src="'+w+'"]')==null){var s=d.createElement("script");s.src=w,s.onload=v,s.onerror=v,d.body.appendChild(s);}
+</script>
+
+<!-- Chat Widget JavaScript -->
+<script>
+const WEBHOOK_URL = 'https://n8n.autonique.ai/webhook/clinic-demo';
+let isLoading = false;
+let sessionPatientName = null;
+let currentLang = 'EN';
+
+const content = {
+  EN: {
+    welcome: 'Welcome!',
+    subtitle: 'Please enter your name to get started.',
+    placeholder: 'Your name...',
+    startBtn: 'Start Chat',
+    greeting: name => `Hello ${name}! I'm the AUTONIQUE AI Receptionist. I can help you book, cancel, or reschedule appointments. How can I assist you today?`,
+    inputPlaceholder: 'Type your message...',
+    disclaimer: '🔴 Live system — messages are processed by real AI and saved to pipeline',
+    errorMsg: 'Sorry, there was a connection issue. Please try again.',
+    fallback: 'Thank you for your message. Our team will assist you shortly.',
+    chips: ['Book appointment tomorrow at 5 PM', 'Cancel my appointment', 'Reschedule to 6 PM']
+  },
+  AR: {
+    welcome: 'أهلاً بك!',
+    subtitle: 'يرجى إدخال اسمك للبدء.',
+    placeholder: 'اسمك...',
+    startBtn: 'ابدأ المحادثة',
+    greeting: name => `مرحباً ${name}! أنا المساعد الذكي لعيادة أوتونيك. يمكنني مساعدتك في حجز أو إلغاء أو تعديل مواعيدك. كيف يمكنني مساعدتك اليوم؟`,
+    inputPlaceholder: 'اكتب رسالتك...',
+    disclaimer: '🔴 نظام مباشر — تتم معالجة الرسائل بالذكاء الاصطناعي وحفظها',
+    errorMsg: 'عذراً، حدث خطأ في الاتصال. يرجى المحاولة مجدداً.',
+    fallback: 'شكراً لرسالتك. سيتواصل معك فريقنا قريباً.',
+    chips: ['أريد حجز موعد غداً الساعة 5 مساءً', 'أريد إلغاء موعدي', 'أريد تغيير موعدي إلى الساعة 6']
+  }
+};
+
+const suggestions = {
+  EN: ['Book an appointment tomorrow at 5 PM', 'Cancel my appointment tomorrow at 5 PM', 'Reschedule my appointment to 6 PM'],
+  AR: ['أريد حجز موعد غداً الساعة 5 مساءً', 'أريد إلغاء موعدي غداً الساعة 5 مساءً', 'أريد تغيير موعدي إلى الساعة 6 مساءً']
+};
+
+function setLanguage(lang) {
+  currentLang = lang;
+  document.getElementById('btnEN').classList.toggle('active', lang === 'EN');
+  document.getElementById('btnAR').classList.toggle('active', lang === 'AR');
+
+  const c = content[lang];
+  document.getElementById('nameTitle').textContent = c.welcome;
+  document.getElementById('nameSubtitle').textContent = c.subtitle;
+  document.getElementById('nameInput').placeholder = c.placeholder;
+  document.getElementById('startText').textContent = c.startBtn;
+  document.getElementById('chatInput').placeholder = c.inputPlaceholder;
+  document.getElementById('chatDisclaimer').textContent = c.disclaimer;
+
+  // Update suggestion chips
+  document.getElementById('chip1text').textContent = lang === 'EN' ? 'Book appointment' : 'حجز موعد';
+  document.getElementById('chip2text').textContent = lang === 'EN' ? 'Cancel appointment' : 'إلغاء موعد';
+  document.getElementById('chip3text').textContent = lang === 'EN' ? 'Reschedule' : 'تعديل موعد';
+
+  // RTL support for Arabic
+  document.getElementById('chatMessages').style.direction = lang === 'AR' ? 'rtl' : 'ltr';
+  document.getElementById('chatInput').style.direction = lang === 'AR' ? 'rtl' : 'ltr';
+  document.getElementById('nameInput').style.direction = lang === 'AR' ? 'rtl' : 'ltr';
+}
+
+function submitName() {
+  const nameInput = document.getElementById('nameInput');
+  const name = nameInput.value.trim();
+  if (!name) {
+    nameInput.style.borderColor = '#EF4444';
+    nameInput.focus();
+    return;
+  }
+
+  sessionPatientName = name;
+
+  // Hide name capture, show chat
+  document.getElementById('nameCapture').style.display = 'none';
+  document.getElementById('chatMessages').style.display = 'flex';
+  document.getElementById('chatSuggestions').style.display = 'flex';
+  document.getElementById('chatInputRow').style.display = 'flex';
+  document.getElementById('chatDisclaimer').style.display = 'block';
+
+  // Add greeting message
+  const c = content[currentLang];
+  addMessage(c.greeting(name), 'bot');
+  document.getElementById('chatInput').focus();
+}
+
+function getCurrentTime() {
+  return new Date().toLocaleTimeString('en-US', { hour: '2-digit', minute: '2-digit' });
+}
+
+function addMessage(text, type) {
+  const messages = document.getElementById('chatMessages');
+  const div = document.createElement('div');
+  div.className = `chat-message ${type}`;
+  div.style.direction = currentLang === 'AR' ? 'rtl' : 'ltr';
+  div.innerHTML = `
+    <div class="message-bubble">${text}</div>
+    <div class="message-time">${getCurrentTime()}</div>
+  `;
+  messages.appendChild(div);
+  messages.scrollTop = messages.scrollHeight;
+}
+
+function showTyping() {
+  const messages = document.getElementById('chatMessages');
+  const div = document.createElement('div');
+  div.className = 'chat-message bot';
+  div.id = 'typingIndicator';
+  div.innerHTML = `
+    <div class="message-bubble typing">
+      <div class="typing-dot"></div>
+      <div class="typing-dot"></div>
+      <div class="typing-dot"></div>
+    </div>
+  `;
+  messages.appendChild(div);
+  messages.scrollTop = messages.scrollHeight;
+}
+
+function removeTyping() {
+  const indicator = document.getElementById('typingIndicator');
+  if (indicator) indicator.remove();
+}
+
+function addPipelineEntry(data) {
+  const empty = document.getElementById('pipelineEmpty');
+  if (empty) empty.style.display = 'none';
+
+  const entries = document.getElementById('pipelineEntries');
+  const time = getCurrentTime();
+  const intent = data.intent || 'INQUIRY';
+  const name = data.patient || sessionPatientName || 'Patient';
+  const apptTime = data.time || '';
+  const apptDate = data.date || '';
+
+  let detail = '';
+  if (intent === 'BOOKING') detail = `${apptDate} at ${apptTime}`;
+  else if (intent === 'CANCELLATION') detail = 'Appointment cancelled';
+  else if (intent === 'RESCHEDULING') detail = `Rescheduled to ${apptTime || data.new_time || '6:00 PM'}`;
+  else detail = 'Inquiry received';
+
+  const entry = document.createElement('div');
+  entry.className = 'pipeline-entry';
+  entry.innerHTML = `
+    <div class="pipeline-entry-header">
+      <span class="pipeline-intent-badge intent-${intent}">${intent}</span>
+      <span class="pipeline-entry-time">${time}</span>
+    </div>
+    <div class="pipeline-entry-name">${name}</div>
+    <div class="pipeline-entry-detail">${detail}</div>
+    <div class="pipeline-saved-badge">
+      <svg viewBox="0 0 24 24" fill="currentColor" width="10" height="10"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41L9 16.17z"/></svg>
+      Saved to pipeline
+    </div>
+  `;
+  entries.insertBefore(entry, entries.firstChild);
+}
+
+async function sendMessage() {
+  if (isLoading) return;
+  const input = document.getElementById('chatInput');
+  const text = input.value.trim();
+  if (!text) return;
+
+  addMessage(text, 'user');
+  input.value = '';
+  document.getElementById('chatSuggestions').style.display = 'none';
+
+  isLoading = true;
+  document.getElementById('sendBtn').disabled = true;
+  showTyping();
+
+  try {
+    const response = await fetch(WEBHOOK_URL, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({
+        message: text,
+        name: sessionPatientName,
+        language: currentLang
+      })
+    });
+
+    const data = await response.json();
+    removeTyping();
+
+    if (data.confirmation) {
+      addMessage(data.confirmation, 'bot');
+      addPipelineEntry(data);
+    } else {
+      addMessage(content[currentLang].fallback, 'bot');
+    }
+  } catch (err) {
+    removeTyping();
+    addMessage(content[currentLang].errorMsg, 'bot');
+  }
+
+  isLoading = false;
+  document.getElementById('sendBtn').disabled = false;
+  input.focus();
+}
+
+function sendSuggestion(text) {
+  document.getElementById('chatInput').value = text;
+  sendMessage();
+}
+
+function handleKeyPress(e) {
+  if (e.key === 'Enter') sendMessage();
+}
+
+// Allow Enter key on name input
+document.addEventListener('DOMContentLoaded', function() {
+  document.getElementById('nameInput').addEventListener('keypress', function(e) {
+    if (e.key === 'Enter') submitName();
+  });
+});
+
+// ===== FULL PAGE LANGUAGE TOGGLE =====
+let pageLang = 'EN';
+
+const pageContent = {
+  EN: {
+    // Nav
+    navServices: 'Services', navWhy: 'Why Us', navDemo: 'Try Demo',
+    navContact: 'Contact', navCta: 'Book Free Demo', langBtn: 'عربي',
+    // Hero
+    eyebrow: 'AI Automation · Engineered in Kuwait',
+    h1: 'AI Automation, <span class="accent">Engineered</span> for Growth.',
+    sub: 'We build intelligent systems that capture, qualify, and convert leads — so your team can focus on closing.',
+    urgency: '⚡ Clinics are losing patients daily due to slow replies — we fix that in 48 hours.',
+    heroCta1: 'Book Free Demo', heroCta2: 'See It Work Live', heroCta3: 'Chat on WhatsApp',
+    // Trust strip
+    t1n: '<30s', t1l: 'WhatsApp response to every lead',
+    t2n: '70%', t2l: 'Missed leads recovered',
+    t3n: '48h', t3l: 'From signup to live system',
+    t4n: '24/7', t4l: 'AI working while you sleep',
+    // Problem
+    probEyebrow: 'The Problem',
+    probTitle: 'Stop losing leads. <br><span class="accent">Start scaling intelligently.</span>',
+    probBody: 'Most businesses lose leads to slow follow-ups, missed messages, and disorganized pipelines. Autonique deploys end-to-end AI automation systems that work 24/7 — qualifying every lead, replying instantly, and never letting one slip through.',
+    // Services
+    servEyebrow: 'What We Build',
+    servTitle: 'Premium <span class="accent">AI systems</span> for ambitious teams.',
+    servSub: 'Each solution is engineered with production-grade architecture, designed to scale with your business and deliver measurable outcomes.',
+    s1: 'AI Lead Generation', s1d: 'Capture, qualify, and prioritize every lead with AI-driven workflows that never sleep. Hot, warm, and cold routing built in.',
+    s2: 'WhatsApp Automation', s2d: 'Instant, intelligent replies via WhatsApp. Personalized at scale — across thousands of conversations, in any language.',
+    s3: 'CRM & Pipeline Systems', s3d: 'Full sales pipeline visibility with auto-updating dashboards, classification, and SLA tracking. Built for speed and clarity.',
+    s4: 'Custom AI Workflows', s4d: 'Bespoke automation engineered for your business. From content generation to multi-step decision trees and integrations.',
+    s5: 'AI Receptionist for Clinics', s5d: '24/7 booking, triage, and patient communication. Multi-lingual, calendar-integrated, and built for healthcare workflows.',
+    // Why
+    whyEyebrow: 'Why Autonique',
+    whyTitle: 'Engineered for <span class="accent">precision</span>. Designed for scale.',
+    whySub: "We don't ship templates. Every system we build is purpose-engineered, production-tested, and aligned with your business outcomes.",
+    w1n: '01 — Premium Engineering', w1t: 'Production-grade architecture', w1d: 'Clean code, error handling, monitoring. Every workflow is built with the discipline of enterprise infrastructure — not a quick demo.',
+    w2n: '02 — Rapid Delivery', w2t: 'From concept to live system in days', w2d: 'Our delivery cadence is measured in days, not months. Most clients see their first AI workflow live within a week of kickoff.',
+    w3n: '03 — Full Ownership', w3t: 'You own everything we build', w3d: 'Code, credentials, accounts, documentation. No vendor lock-in. Complete handover with every project — by design.',
+    // Demo
+    demoEyebrow: 'Live AI Demo',
+    demoTitle: 'Experience the <span class="accent">AI Receptionist</span> live.',
+    demoSub: 'Type a message as a patient would — book, cancel, or reschedule an appointment. Watch the AI handle it instantly in Arabic or English.',
+    // CTA Banner
+    ctaTitle: 'Ready to <span class="accent">automate</span> what matters?',
+    ctaBody: "Tell us about your operation. We'll respond within hours with a tailored automation roadmap.",
+    ctaBtn1: 'Book Free Demo', ctaBtn2: 'Talk to us',
+    // Form
+    formTitle: 'Let\'s <span class="accent">build something</span> intelligent.',
+    formSub: "Share a few details about your business and we'll respond with a custom automation plan within hours.",
+    // Footer
+    footerTag: 'Premium AI automation systems engineered for ambitious teams. Designed in Kuwait, deployed globally.',
+    footerCopy: '© 2026 Autonique. All rights reserved.',
+    footerCraft: 'Crafted with intention.',
+    dir: 'ltr'
+  },
+  AR: {
+    navServices: 'الخدمات', navWhy: 'لماذا نحن', navDemo: 'جرب الديمو',
+    navContact: 'تواصل', navCta: 'احجز عرضاً مجانياً', langBtn: 'English',
+    eyebrow: 'أتمتة الذكاء الاصطناعي · مصممة في الكويت',
+    h1: 'أتمتة الذكاء الاصطناعي، <span class="accent">مُهندسة</span> للنمو.',
+    sub: 'نبني أنظمة ذكية تلتقط العملاء المحتملين وتؤهلهم وتحوّلهم — حتى يتمكن فريقك من التركيز على الإغلاق.',
+    urgency: '⚡ العيادات تفقد المرضى يومياً بسبب ردود الفعل البطيئة — نحل ذلك في 48 ساعة.',
+    heroCta1: 'احجز عرضاً مجانياً', heroCta2: 'شاهد كيف يعمل', heroCta3: 'تواصل عبر واتساب',
+    t1n: '30 ث', t1l: 'رد واتساب لكل عميل محتمل',
+    t2n: '70%', t2l: 'استعادة العملاء الفائتين',
+    t3n: '48 س', t3l: 'من التسجيل إلى النظام الحي',
+    t4n: '24/7', t4l: 'الذكاء الاصطناعي يعمل أثناء نومك',
+    probEyebrow: 'المشكلة',
+    probTitle: 'توقف عن خسارة العملاء. <br><span class="accent">ابدأ التوسع بذكاء.</span>',
+    probBody: 'معظم الشركات تخسر العملاء بسبب المتابعة البطيئة والرسائل الفائتة والمسارات غير المنظمة. تنشر أوتونيك أنظمة أتمتة ذكاء اصطناعي شاملة تعمل على مدار الساعة.',
+    servEyebrow: 'ما نبنيه',
+    servTitle: 'أنظمة <span class="accent">ذكاء اصطناعي</span> متميزة للفرق الطموحة.',
+    servSub: 'كل حل مهندس بمعمارية احترافية، مصمم للتوسع مع عملك وتحقيق نتائج قابلة للقياس.',
+    s1: 'توليد العملاء المحتملين بالذكاء الاصطناعي', s1d: 'التقاط وتأهيل وترتيب أولويات كل عميل بسير عمل مدفوع بالذكاء الاصطناعي.',
+    s2: 'أتمتة واتساب', s2d: 'ردود فورية وذكية عبر واتساب. مخصصة على نطاق واسع — عبر آلاف المحادثات بأي لغة.',
+    s3: 'أنظمة CRM والمسار', s3d: 'رؤية كاملة لمسار المبيعات مع لوحات تحديث تلقائية وتتبع SLA.',
+    s4: 'سير عمل ذكاء اصطناعي مخصص', s4d: 'أتمتة مخصصة لعملك. من إنشاء المحتوى إلى التكاملات المعقدة.',
+    s5: 'موظف استقبال ذكي للعيادات', s5d: 'حجز على مدار الساعة وتواصل مع المرضى متعدد اللغات.',
+    whyEyebrow: 'لماذا أوتونيك',
+    whyTitle: 'مُهندسة <span class="accent">بدقة</span>. مصممة للتوسع.',
+    whySub: 'لا نشحن قوالب. كل نظام نبنيه مخصص ومختبر ومتوافق مع أهداف عملك.',
+    w1n: '01 — هندسة متميزة', w1t: 'معمارية احترافية', w1d: 'كود نظيف، معالجة أخطاء، مراقبة. كل سير عمل مبني بانضباط البنية التحتية المؤسسية.',
+    w2n: '02 — تسليم سريع', w2t: 'من الفكرة إلى النظام الحي في أيام', w2d: 'يُقاس إيقاع تسليمنا بالأيام لا الأشهر. معظم العملاء يرون سير العمل الأول حياً خلال أسبوع.',
+    w3n: '03 — ملكية كاملة', w3t: 'أنت تمتلك كل ما نبنيه', w3d: 'الكود والبيانات والحسابات والوثائق. لا قيود على البائع. تسليم كامل مع كل مشروع.',
+    demoEyebrow: 'عرض مباشر',
+    demoTitle: 'جرب <span class="accent">موظف الاستقبال الذكي</span> الآن.',
+    demoSub: 'اكتب رسالة كما يفعل المريض — احجز أو ألغِ أو عدّل موعداً. شاهد الذكاء الاصطناعي يتعامل معه فوراً.',
+    ctaTitle: 'هل أنت مستعد <span class="accent">لأتمتة</span> ما يهم؟',
+    ctaBody: 'أخبرنا عن عملك. سنرد في غضون ساعات بخارطة طريق أتمتة مخصصة.',
+    ctaBtn1: 'احجز عرضاً مجانياً', ctaBtn2: 'تواصل معنا',
+    formTitle: 'لنبني <span class="accent">شيئاً ذكياً</span> معاً.',
+    formSub: 'شاركنا تفاصيل عملك وسنرد بخطة أتمتة مخصصة خلال ساعات.',
+    footerTag: 'أنظمة أتمتة ذكاء اصطناعي متميزة مصممة للفرق الطموحة. مصنوعة في الكويت.',
+    footerCopy: '© 2026 أوتونيك. جميع الحقوق محفوظة.',
+    footerCraft: 'مصنوع باحتراف.',
+    dir: 'rtl'
+  }
+};
+
+function togglePageLanguage() {
+  pageLang = pageLang === 'EN' ? 'AR' : 'EN';
+  applyPageLanguage(pageLang);
+}
+
+function applyPageLanguage(lang) {
+  const c = pageContent[lang];
+  document.documentElement.dir = c.dir;
+  document.documentElement.lang = lang === 'AR' ? 'ar' : 'en';
+
+  // Nav
+  safeText('[data-t="navServices"]', c.navServices);
+  safeText('[data-t="navWhy"]', c.navWhy);
+  safeText('[data-t="navDemo"]', c.navDemo);
+  safeText('[data-t="navContact"]', c.navContact);
+  safeText('[data-t="navCta"]', c.navCta);
+  safeText('#pageLangLabel', c.langBtn);
+
+  // Hero
+  safeText('[data-t="eyebrow"]', c.eyebrow);
+  safeHTML('[data-t="h1"]', c.h1);
+  safeText('[data-t="sub"]', c.sub);
+  safeText('[data-t="urgency"]', c.urgency);
+  safeText('[data-t="heroCta1"]', c.heroCta1);
+  safeText('[data-t="heroCta2"]', c.heroCta2);
+  safeText('[data-t="heroCta3"]', c.heroCta3);
+
+  // Trust
+  safeText('[data-t="t1n"]', c.t1n); safeText('[data-t="t1l"]', c.t1l);
+  safeText('[data-t="t2n"]', c.t2n); safeText('[data-t="t2l"]', c.t2l);
+  safeText('[data-t="t3n"]', c.t3n); safeText('[data-t="t3l"]', c.t3l);
+  safeText('[data-t="t4n"]', c.t4n); safeText('[data-t="t4l"]', c.t4l);
+
+  // Problem
+  safeText('[data-t="probEyebrow"]', c.probEyebrow);
+  safeHTML('[data-t="probTitle"]', c.probTitle);
+  safeText('[data-t="probBody"]', c.probBody);
+
+  // Services
+  safeText('[data-t="servEyebrow"]', c.servEyebrow);
+  safeHTML('[data-t="servTitle"]', c.servTitle);
+  safeText('[data-t="servSub"]', c.servSub);
+  safeText('[data-t="s1"]', c.s1); safeText('[data-t="s1d"]', c.s1d);
+  safeText('[data-t="s2"]', c.s2); safeText('[data-t="s2d"]', c.s2d);
+  safeText('[data-t="s3"]', c.s3); safeText('[data-t="s3d"]', c.s3d);
+  safeText('[data-t="s4"]', c.s4); safeText('[data-t="s4d"]', c.s4d);
+  safeText('[data-t="s5"]', c.s5); safeText('[data-t="s5d"]', c.s5d);
+
+  // Why
+  safeText('[data-t="whyEyebrow"]', c.whyEyebrow);
+  safeHTML('[data-t="whyTitle"]', c.whyTitle);
+  safeText('[data-t="whySub"]', c.whySub);
+  safeText('[data-t="w1n"]', c.w1n); safeText('[data-t="w1t"]', c.w1t); safeText('[data-t="w1d"]', c.w1d);
+  safeText('[data-t="w2n"]', c.w2n); safeText('[data-t="w2t"]', c.w2t); safeText('[data-t="w2d"]', c.w2d);
+  safeText('[data-t="w3n"]', c.w3n); safeText('[data-t="w3t"]', c.w3t); safeText('[data-t="w3d"]', c.w3d);
+
+  // Demo
+  safeText('[data-t="demoEyebrow"]', c.demoEyebrow);
+  safeHTML('[data-t="demoTitle"]', c.demoTitle);
+  safeText('[data-t="demoSub"]', c.demoSub);
+
+  // CTA Banner
+  safeHTML('[data-t="ctaTitle"]', c.ctaTitle);
+  safeText('[data-t="ctaBody"]', c.ctaBody);
+  safeText('[data-t="ctaBtn1"]', c.ctaBtn1);
+  safeText('[data-t="ctaBtn2"]', c.ctaBtn2);
+
+  // Form
+  safeHTML('[data-t="formTitle"]', c.formTitle);
+  safeText('[data-t="formSub"]', c.formSub);
+
+  // Footer
+  safeText('[data-t="footerTag"]', c.footerTag);
+  safeText('[data-t="footerCopy"]', c.footerCopy);
+  safeText('[data-t="footerCraft"]', c.footerCraft);
+
+  // Sync chat widget language
+  if (lang === 'AR' && currentLang !== 'AR') setLanguage('AR');
+  if (lang === 'EN' && currentLang !== 'EN') setLanguage('EN');
+}
+
+function safeText(selector, text) {
+  const el = document.querySelector(selector);
+  if (el) el.textContent = text;
+}
+function safeHTML(selector, html) {
+  const el = document.querySelector(selector);
+  if (el) el.innerHTML = html;
+}
+</script>
+
+</body>
+</html>
